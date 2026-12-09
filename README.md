@@ -280,6 +280,7 @@ Popular tools for running applications and services on VPS servers.
 - [VPS Tutorials](https://vpspromohub.com/tutorials) - VPS deployment, security, and self-hosting guides.
 - [LowEndTalk](https://lowendtalk.com/) - Community for VPS and budget hosting discussions.
 - [LowEndBox](https://lowendbox.com/) - Budget VPS and hosting deals.
+- [SaaS Renewal Price Ledger](https://github.com/666break/saas-renewal-price-ledger) - CSV tables of hosting plan terms, renewal prices and coupon-code checks, read from official pages.
 
 ---
 
