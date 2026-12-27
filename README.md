@@ -278,6 +278,7 @@ Popular tools for running applications and services on VPS servers.
 - [VPS Plans](https://vpspromohub.com/vps) - Compare VPS plans by price and specifications.
 - [VPS Reviews](https://vpspromohub.com/reviews) - VPS provider reviews and comparisons.
 - [VPS Tutorials](https://vpspromohub.com/tutorials) - VPS deployment, security, and self-hosting guides.
+- [VPNsmith VPS Price Tracker](https://www.vpnsmith.com/en/tools/vps-price-tracker) - Dated VPS price readings for comparing provider offers; the site uses affiliate links.
 - [LowEndTalk](https://lowendtalk.com/) - Community for VPS and budget hosting discussions.
 - [LowEndBox](https://lowendbox.com/) - Budget VPS and hosting deals.
 
